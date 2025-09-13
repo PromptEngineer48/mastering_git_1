@@ -11,3 +11,8 @@ git config --global user.email 'promptengineer48@gmail.com'
 git init
 
 git status # to see the status of your code
+
+git log # to see the log history
+
+# how to restore
+git 
